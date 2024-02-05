@@ -17,7 +17,7 @@ This documentation provides a step-by-step guide to help you set up the GNS3 VM 
 3. Use the `scp` command to securely copy the OVA file to your Proxmox server. Replace `<your_proxmox_ip>` with the IP address of your Proxmox server:
 
    ```bash
-   scp './GNS3 VM.ova' root@<your_proxmox_ip>:/tmp
+   scp './GNS3 VM.ova' user@<your_proxmox_ip>:/tmp
    ```
 
 ## Step 3: Access Your Proxmox Server
@@ -25,7 +25,7 @@ This documentation provides a step-by-step guide to help you set up the GNS3 VM 
 1. Open an SSH session to your Proxmox server. Replace `<your_proxmox_ip>` with the IP address of your Proxmox server:
 
    ```bash
-   ssh root@<your_proxmox_ip>
+   ssh user@<your_proxmox_ip>
    ```
 
 2. Change the directory to `/tmp`:
