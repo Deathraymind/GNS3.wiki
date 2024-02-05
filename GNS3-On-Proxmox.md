@@ -57,7 +57,7 @@ This documentation provides a step-by-step guide to help you set up the GNS3 VM 
 4. Select the VM, go to the "Hardware" section, and adjust the following settings:
    - **Memory**: Increase the memory allocation. More memory is better, but adjust according to your server's capabilities. Set the minimum RAM to 1200.
    - **CPU**: Add more cores and set the type to "host."
-   - **Network Device**: Add a network device and set it to "vmbro2."
+   - **Network Device**: Add a network device and set it to "vmbro1."
 
 ## Step 5: Boot and Access the VM
 
